@@ -5,7 +5,7 @@
 
 set host = `uname -n`
 set FORTRAN = ifort
-if ($host == "bender.gsfc.nasa.gov") then
+if ($host == "syrinx") then
 set FORTRAN = gfortran
 endif
 
@@ -13,5 +13,6 @@ source env@/g5_modules # to be sure
 mkdir -p build
 cd build
 cmake .. -DBASEDIR=$BASEDIR/`uname -s` \
+         -DUSE_F2PY=OFF \
          -DCMAKE_Fortran_COMPILER=$FORTRAN \
          -DCMAKE_INSTALL_PREFIX=../install

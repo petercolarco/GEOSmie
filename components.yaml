@@ -4,23 +4,23 @@ GEOSmie:
 
 env:
   local: ./env@
-  remote: ../ESMA_env.git
+  remote: https://github.com/GEOS-ESM/ESMA_env.git
   tag: v4.38.0
   develop: main
 
 cmake:
   local: ./cmake@
-  remote: ../ESMA_cmake.git
+  remote: https://github.com/GEOS-ESM/ESMA_cmake.git
   tag: v3.62.1
   develop: develop
 
 ecbuild:
   local: ./cmake@/ecbuild@
-  remote: ../ecbuild.git
+  remote: https://github.com/GEOS-ESM/ecbuild.git
   tag: geos/v1.4.0
 
 GMAOpyobs:
   local: ./src/Shared/GMAO_Shared/GMAO_pyobs@
-  remote: ../GMAOpyobs.git
+  remote: https://github.com/GEOS-ESM/GMAOpyobs.git
   tag: v1.7.0
   develop: develop
